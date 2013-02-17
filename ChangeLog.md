@@ -1,3 +1,10 @@
+### 0.99.3
+
+* Strengthen the core processing classes with regards to ill arguments.
+* Add `SchemaVersion`.
+* Add `ProcessorMap` as a processor selector according to values of keys in a `Map`.
+* Add value holder classes.
+
 ### 0.99.2
 
 * Migrate some tests from -validator which weren't migrated yet.
