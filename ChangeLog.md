@@ -1,3 +1,11 @@
+### 0.99.4
+
+* Import `Frozen`, `Thawed`, `Dictionary{,Builder}`.
+* Import all tree and reference packages as well.
+* Import `JsonSchemaEquivalence`.
+* Import some Javadoc.
+* Make `Dictionary` more robust to errors.
+
 ### 0.99.3
 
 * Strengthen the core processing classes with regards to ill arguments.
