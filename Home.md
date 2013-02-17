@@ -4,4 +4,4 @@ This API will soon be documented, laden with examples etc. Right now it isn't...
 
 ### Versions
 
-* current version: <b>0.99.2</b> ([ChangeLog](wiki/ChangeLog))
+* current version: <b>0.99.3</b> ([ChangeLog](wiki/ChangeLog))
