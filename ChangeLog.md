@@ -1,3 +1,11 @@
+### 0.99.5
+
+* Full javadoc, at last (although not perfect yet).
+* Strengthen a lot of parts on the code with additional tests.
+* Use jcip-annotations to document thread safety (or not).
+* Some internal code rework.
+
+
 ### 0.99.4
 
 * Import `Frozen`, `Thawed`, `Dictionary{,Builder}`.
