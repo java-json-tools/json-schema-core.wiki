@@ -1,8 +1,6 @@
-### Work in progress
+### Feature set
 
-This API will soon be documented, laden with examples etc. Right now it isn't...
-
-See ([here](wiki/Architecture))
+This API already has its javadoc written. However it is not complete and does not reflect what it can do. For this, see ([this page](wiki/Architecture)).
 
 ### Versions
 
