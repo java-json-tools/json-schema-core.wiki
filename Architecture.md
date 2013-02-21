@@ -126,7 +126,7 @@ For instance, if you have a `MyProcessorException` exception which you wish to b
 @Override
 public ProcessingMessage newMessage()
 {
-    return new ProcessingMessage().setExceptionProvider(new ExceptionProvider()
+    return new ProcessingMessage().put("value", myValue).setExceptionProvider(new ExceptionProvider()
     {
         @Override
         public ProcessingException doException(final ProcessingMessage message)
