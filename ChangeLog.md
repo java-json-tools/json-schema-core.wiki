@@ -1,3 +1,9 @@
+### 0.99.6
+
+* Complete reporting refactoring
+* Javadoc updates
+* Introduce `CachingProcessor`, deprecate `ProcessingCache`
+
 ### 0.99.5
 
 * Full javadoc, at last (although not perfect yet).
