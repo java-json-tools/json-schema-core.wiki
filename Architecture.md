@@ -10,7 +10,7 @@ This is, with logging, the core component of this library.
 
 ### Processor
 
-Processors are the main unit of work. The main interface is `Processor<IN, OUT>`. It has three helper classes: `ProcessorChain`, `ProcessorMap` and `ProcessorSelector`.
+Processors are the main unit of work. The main interface is `Processor<IN, OUT>`. It has four helper classes: `ProcessorChain`, `ProcessorMap`, `ProcessorSelector` and `CachingProcessor`.
 
 The `Processor` interface itself is quite simple:
 
@@ -21,6 +21,8 @@ public interface Processor<IN extends MessageProvider, OUT extends MessageProvid
         throws ProcessingException;
 }
 ```
+
+See the section about logging for more explanations about `MessageProvider`.
 
 ### ProcessorChain
 
@@ -69,27 +71,83 @@ final Processor<IN, OUT> processor = new ProcessorSelector<IN, OUT>()
     .getProcessor();
 ```
 
+### CachingProcessor
+
+This class implements `Processor`, and has the ability to cache the results of previous computations. The most simple usage is:
+
+```java
+final Processor<IN, OUT> processor = new CachingProcessor<IN, OUT>(baseProcessor);
+```
+
+You can also use an `Equivalence<IN>` on the input as the second argument: this way, if two instances of an input are deemed equivalent, they will be only cached once:
+
+```java
+final Processor<IN, OUT> processor = new CachingProcessor<IN, OUT>(baseProcessor, inputEquivalence);
+```
+
 ### Putting all this together
 
 Given that all these utility classes output processors, you can create arbitrarily complex chains. For instance, [json-schema-validator](https://github.com/fge/json-schema-validator) uses a combination of the following:
 
 * it uses `ProcessorChain` to chain together ref resolving, syntax validation, schema digesting, keyword building;
-* it uses `ProcessorMap` to act according to the schema's declared `$schema`.
+* it uses `ProcessorMap` to act according to the schema's declared `$schema`;
+* it uses `CachingProcessor` to cache the results of previously computed references and keyword builds.
 
-## Logging
+## Exceptions
 
-**CURRENTLY IN REWORK**
+### Checked exceptions
 
-The base interface for this is `ProcessingReport`. It contains logging methods with familiar names like `.debug()`, `.info()`, `.warn()` and `.error()`. As it is an interface, the way to handle messages passed as arguments (which are `ProcessingMessage`s, see below) is entirely up to implementations.
+Checked exceptions are `ProcessingException` and derivates. This is the base exception issued by processors when they either throw it by themselves or if the exception threshold of a report has been reached (see below).
 
-The base abstract class implementing this interface allows you to set the logging threshold and exception threshold as well, which is how you can tell the validation process to stop at the first error.
+### Unchecked exceptions
 
-### Logging messages and exceptions
+Unchecked exceptions are `ProcessingError` and derivates. They are meant to be issued when a configuration error occurs, or illegal inputs are detected (such as null values where they are not allowed etc).
 
-The `ProcessingMessage` class is what processors use to report messages to a `ProcessingReport`, as already mentioned. One feature of processing messages is that they have a builtin exception mechanism, via the `.asException()` method. The base abstract implementation of a report, `AbstractProcessingReport`, uses that (`throw message.asException();`) to throw exceptions when the log level of a message is greater than, or equal to, the exception threshold.
+As such, they are separate from "normal" processing exceptions.
 
-By default, the exception thrown is a plain `ProcessingException`. You can change that by using `.setExceptionProvider()` and provide this method with an implementation of `ExceptionProvider`. This allows to differentiate exceptions according to which processor threw the exception.
+## Logging 
 
-Note however that all exceptions must be subclasses of `ProcessingException`.
+### Introduction
 
-There is also an <b>unchecked</b> exception class called `ProcessingConfigurationError`. As its name says, this class, and its subclasses, are used when configuration errors are encountered. As you cannot alter a validator once it is built (at least, not with this library), those exceptions are guaranteed never to be thrown while processing.
+Logging is based on two components: reports and messages. Each of these are configurable according to your needs.
+
+### Messages
+
+The main class of a message is `ProcessingMessage`. It has various `.put()` methods, all returning `this` so you can chain them.
+
+There are two closely related interfaces:
+
+* `MessageProvider` is an interface which all processor inputs and outputs must implement: its role is to provide a `Processor` with a message template generated according to the input;
+* `ExceptionProvider` is an interface which is implementable and which can be set on a message (via `.setExceptionProvider()`): this will be used by the `.asException()` method of `ProcessingMessage` to provide an exception to throw, which also depends on the message.
+
+For instance, if you have a `MyProcessorException` exception which you wish to be issued if a message is logged at a level raising an exception, you can write your `MessageProvider` of your input like so:
+
+```java
+@Override
+public ProcessingMessage newMessage()
+{
+    return new ProcessingMessage().setExceptionProvider(new ExceptionProvider()
+    {
+        @Override
+        public ProcessingException doException(final ProcessingMessage message)
+        {
+            return new MyProcessorException(message);
+        }
+    });
+}
+```
+
+You therefore need not worry about what type of exception will be thrown: it will be built into each message you will obtain from your processing input.
+
+### Reports
+
+The main interface is `ProcessingReport`. While you could implement this interface directly, it is recommended that you extend `AbstractProcessingReport` instead, which ensures that the (documented) `ProcessingReport` contract is obeyed (extending this latter class only requires you to implement one method, versus the 8 of `ProcessingReport`).
+
+There are two main configurable features of a processing report:
+
+* its log level: all messages with a log level strictly lower than this log level will not be taken into account;
+* its exception threshold: all messages with a log level greater than, or equal to, this threshold will raise an exception instead of being logged.
+
+A report has the classical `.debug()`, `.info()`, `.warn()` and `.error()` methods which you can use in your reports. A report will be considered a failure if any error message is being injected into the report. Finally, there is also a `.mergeWith()` which allows to merge two reports together.
+
+The library comes with two implementations: `ListProcessingReport`, which stores all processing messages in a `List`, and `ConsoleProcessingReport`, which prints all messages to `System.out`.
