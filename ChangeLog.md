@@ -1,3 +1,16 @@
+### 0.99.8
+
+* Complete Javadoc
+* Remove `ProcessingCache` class
+* Add a pretty printer to `JacksonUtils`.
+* Fix `AbstractProcessingReport`'s bug with merging (success status was not correctly reported when merging reports without messages)
+* New `ForwardingReport` class
+* Various code cleanups
+
+### 0.99.7
+
+* Oops... Mishap, this version didn't happen :/ Sh* happens.
+
 ### 0.99.6
 
 * Complete reporting refactoring
