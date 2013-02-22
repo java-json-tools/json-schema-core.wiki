@@ -1,8 +1,8 @@
 ### Feature set
 
-This API already has its javadoc written. However it is not complete and does not reflect what it can do. For this, see ([this page](wiki/Architecture)).
+This API already has its javadoc written. It is now complete. You can also see ([this page](wiki/Architecture)).
 
 ### Versions
 
-* current version: <b>0.99.6</b> ([ChangeLog](wiki/ChangeLog))
+* current version: <b>0.99.8</b> ([ChangeLog](wiki/ChangeLog))
 
