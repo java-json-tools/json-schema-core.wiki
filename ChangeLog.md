@@ -1,3 +1,7 @@
+### 1.0.1
+
+* Introduce `.fatal()` in `ProcessingReport`: there is no choice if correct unchecked reports want to be built in the event where a processor raises an exception without logging any error message.
+
 ### 1.0
 
 * First stable version
