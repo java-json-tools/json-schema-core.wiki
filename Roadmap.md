@@ -12,6 +12,12 @@ Obvious.
 
 Right now, `ValueHolder` needs to be implemented for each value you wish to wrap for processing. Implement a generic way to provide the user with the ability to wrap the types for them.
 
+_A sample implementation already exists in [json-schema-processor-examples](https://github.com/fge/json-schema-processor-examples)_
+
+### ValuePair
+
+Can have its uses. Interface still to be defined however (we don't want to have a `ValueHolder` of a `ValueHolder`).
+
 ## Future plans
 
 Some of these may, or may not, make it in 1.2.x.
