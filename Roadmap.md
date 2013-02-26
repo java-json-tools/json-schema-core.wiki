@@ -8,6 +8,10 @@ Ideas thrown in the wild. Not necessarily in order.
 
 Obvious.
 
+## Future plans
+
+Some of these may, or may not, make it in 1.2.x.
+
 ### Write examples
 
 Not easy to think of "useful" examples for such a generic library...
