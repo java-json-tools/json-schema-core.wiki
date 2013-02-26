@@ -8,6 +8,10 @@ Ideas thrown in the wild. Not necessarily in order.
 
 Obvious.
 
+### Simple input/output wrapper
+
+Right now, `ValueHolder` needs to be implemented for each value you wish to wrap for processing. Implement a generic way to provide the user with the ability to wrap the types for them.
+
 ## Future plans
 
 Some of these may, or may not, make it in 1.2.x.
