@@ -1,8 +1,6 @@
 ## Introduction
 
-This is an overview of the components of this library.
-
-Note that it hasn't reached 1.0 state, and the API may still change while it reaches a stable state.
+This is an overview of the components of this library as of 1.0.x.
 
 ## Processors, processor chains and selectors
 
@@ -85,13 +83,34 @@ You can also use an `Equivalence<IN>` on the input as the second argument: this 
 final Processor<IN, OUT> processor = new CachingProcessor<IN, OUT>(baseProcessor, inputEquivalence);
 ```
 
+### ProcessingResult
+
+This class is a wrapper over a `Processor` allowing two modes of operation: normal processing, and unchecked processing. In unchecked mode, all **checked** exceptions make it into the generated report instead of being thrown like they normally are. A `ProcessingResult` gives access to the result and the report, and can also be used to declare success or failure:
+
+```java
+// OUT is the output type of the processor
+// Normal mode
+final ProcessingResult<OUT> result = ProcessingResult.of(processor, report, input);
+// Unchecked mode
+final ProcessingResult<OUT> result = ProcessingResult.uncheckedResult(processor, report, input);
+// Checking for success
+result.isSuccess();
+// Grab the output value
+result.getResult();
+// Grab the processing report
+result.getReport();
+```
+
+Note that unchecked mode should not be abused of: it can mask exceptions which would be very important to treat by yourself. It can however be very useful for use with a processor you know cannot throw a checked exception.
+
 ### Putting all this together
 
 Given that all these utility classes output processors, you can create arbitrarily complex chains. For instance, [json-schema-validator](https://github.com/fge/json-schema-validator) uses a combination of the following:
 
 * it uses `ProcessorChain` to chain together ref resolving, syntax validation, schema digesting, keyword building;
 * it uses `ProcessorMap` to act according to the schema's declared `$schema`;
-* it uses `CachingProcessor` to cache the results of previously computed references and keyword builds.
+* it uses `CachingProcessor` to cache the results of previously computed references and keyword builds;
+* it uses `ProcessingResult` to operate in unchecked mode.
 
 ## Exceptions
 
