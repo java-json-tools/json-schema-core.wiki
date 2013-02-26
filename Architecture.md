@@ -69,6 +69,8 @@ final Processor<IN, OUT> processor = new ProcessorSelector<IN, OUT>()
     .getProcessor();
 ```
 
+There is one important difference with `ProcessorMap`: **predicates are evaluated in their order of appearance**. As such, if you have more specific predicates, they should appear first.
+
 ### CachingProcessor
 
 This class implements `Processor`, and has the ability to cache the results of previous computations. The most simple usage is:
