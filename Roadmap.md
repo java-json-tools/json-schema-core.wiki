@@ -1,8 +1,16 @@
 ## Notes
 
-Ideas thrown in the wild.
+Ideas thrown in the wild. Not necessarily in order.
 
 ## For 1.2.x
+
+### JSON Patch support
+
+Obvious.
+
+### Write examples
+
+Not easy to think of "useful" examples for such a generic library...
 
 ### Combining outputs into a new input
 
