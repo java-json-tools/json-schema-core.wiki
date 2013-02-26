@@ -43,7 +43,7 @@ This class also provides a `.failOnError()` method which will have the effect to
     protected abstract Function<IN, K> f();
 ```
 
-This `Function<IN, K>` is what will compute the key out of the input. Of course, you should ensure that the key extracted is actually usable as a `Map` key (that is, it obeys the `equals()`/`hashCode()` contract. When implemented, you can do this:
+This `Function<IN, K>` is what will compute the key out of the input. Of course, you should ensure that the key extracted is actually usable as a `Map` key (that is, it obeys the `equals()`/`hashCode()` contract). When implemented, you can do this:
 
 ```java
 final ProcessorMap<K, IN, OUT> myMap = new MyMapper()
