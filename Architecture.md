@@ -122,7 +122,7 @@ There are two distinct walkers: a simple walker, which will not try and resolve 
 
 ### Associated processor
 
-You can also use a walker as a processor. For this, you need to provide both a `SchemaWalkerProvider` and a `SchemaListenerProvider` at build time. The input is a JSON Schema (as a `SchemaHolder` -- note that this class will be obsoleted`), the output is the value produced by the listener, wrapped into a `ValueHolder`.
+You can also use a walker as a processor. For this, you need to provide both a `SchemaWalkerProvider` and a `SchemaListenerProvider` at build time. The input is a JSON Schema (as a `SchemaHolder` -- note that this class will be obsoleted), the output is the value produced by the listener, wrapped into a `ValueHolder`.
 
 ## Exceptions
 
