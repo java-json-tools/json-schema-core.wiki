@@ -114,6 +114,16 @@ Given that all these utility classes output processors, you can create arbitrari
 * it uses `CachingProcessor` to cache the results of previously computed references and keyword builds;
 * it uses `ProcessingResult` to operate in unchecked mode.
 
+## Schema walker, schema listener
+
+A schema walker can walk a JSON Schema recursively. While it walks the schema, it triggers certain events which a schema listener implementation can operate on. A listener produces a value which you can then use.
+
+There are two distinct walkers: a simple walker, which will not try and resolve JSON References; and another one which will try and resolve them. Note that in the second case, the walking process can be interrupted not only if reference resolution fails, but also if reference processing would lead to information loss (resolving to a chile node of the current tree) or infinite recursion (resolving to a parent node of the current tree).
+
+### Associated processor
+
+You can also use a walker as a processor. For this, you need to provide both a `SchemaWalkerProvider` and a `SchemaListenerProvider` at build time. The input is a JSON Schema (as a `SchemaHolder` -- note that this class will be obsoleted`), the output is the value produced by the listener, wrapped into a `ValueHolder`.
+
 ## Exceptions
 
 ### Checked exceptions
