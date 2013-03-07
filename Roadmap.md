@@ -16,7 +16,7 @@ _A sample implementation already exists in [json-schema-processor-examples](http
 
 ### ValuePair
 
-Can have its uses. Interface still to be defined however (we don't want to have a `ValueHolder` of a `ValueHolder`).
+Can have its uses. Interface still to be defined however.
 
 ## Future plans
 
