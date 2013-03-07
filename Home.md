@@ -1,6 +1,6 @@
 ### Feature set
 
-This API already has its javadoc written. It is now complete. You can also see ([this page](wiki/Architecture)).
+This API already has its javadoc written. It is now complete. See [this page](wiki/Architecture) for more details.
 
 ### Versions
 
