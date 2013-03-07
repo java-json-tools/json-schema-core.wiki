@@ -4,5 +4,5 @@ This API already has its javadoc written. It is now complete. You can also see (
 
 ### Versions
 
-* current version: <b>1.0.2</b> ([ChangeLog](wiki/ChangeLog))
-
+* current stable version: <b>1.0.2</b> ([ChangeLog](wiki/ChangeLog));
+* current development version: <b>1.1.0</b> ([ChangeLog](wiki/ChangeLog.devel)).
