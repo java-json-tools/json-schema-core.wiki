@@ -8,15 +8,17 @@ Ideas thrown in the wild. Not necessarily in order.
 
 Obvious.
 
-### Simple input/output wrapper
-
-Right now, `ValueHolder` needs to be implemented for each value you wish to wrap for processing. Implement a generic way to provide the user with the ability to wrap the types for them.
-
-_A sample implementation already exists in [json-schema-processor-examples](https://github.com/fge/json-schema-processor-examples)_
-
 ### ValuePair
 
 Can have its uses. Interface still to be defined however.
+
+### Path redirects
+
+Right now, only schema redirects exist. Also implement path redirects.
+
+### Make schema loading use processors
+
+Right now, all the logic is "hardcoded" within `SchemaLoader`. Split into different processors. Particularly beneficial for URI rework before loading.
 
 ## Future plans
 
