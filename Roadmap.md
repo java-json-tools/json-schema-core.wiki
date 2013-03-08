@@ -4,9 +4,13 @@ Ideas thrown in the wild. Not necessarily in order.
 
 ## For 1.2.x
 
-### JSON Patch support
+### JSON Patch support (in progress)
 
 Obvious.
+
+### Better exception messages when passed a `ProcessingMessage`
+
+There are, after all, a lot of informations in there which can be useful to report. Right now, only the message is reported and this is rather poor.
 
 ### ValuePair
 
