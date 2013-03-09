@@ -1,3 +1,9 @@
+### 1.1.1
+
+* JSON Patch implementation
+* Rework `SchemaListener` events
+* Improve `Processing{Message,Report}`'s `.toString()`
+
 ### 1.1.0
 
 * First version of new development branch
