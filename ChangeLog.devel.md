@@ -1,3 +1,14 @@
+### 1.1.2
+
+* `.toString()` fix for `AbstractProcessingReport`.
+* JSON Patch: fix array index adding.
+* Error messages rework.
+* Make `ProcessorMap` final.
+* Start to implement configuration for schema walking.
+* Update Guava dependency to 14.0.
+* New class `RawProcessor`.
+* One change to `SchemaListener`'s `.onExit()` event.
+
 ### 1.1.1
 
 * JSON Patch implementation
