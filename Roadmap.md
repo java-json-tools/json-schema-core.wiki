@@ -4,17 +4,9 @@ Ideas thrown in the wild. Not necessarily in order.
 
 ## For 1.2.x
 
-### JSON Patch support (in progress)
+### Move JSON Patch and JSON Pointer out of this package
 
-Obvious.
-
-### Better exception messages when passed a `ProcessingMessage`
-
-There are, after all, a lot of informations in there which can be useful to report. Right now, only the message is reported and this is rather poor.
-
-### ValuePair
-
-Can have its uses. Interface still to be defined however.
+Both are in -core for now, but can be used by other packages.
 
 ### Path redirects
 
@@ -41,3 +33,7 @@ Right now, this is done by hand. Scenario:
 * processor `p` has an input consisting of a combination of `O1` and `O2`.
 
 Find a generic way to allow such combinations. Find a generic way to "wait for" `p1` and `p2` before invoking `p`.
+
+### Hyperschema validation support
+
+Use [uri-template](https://github.com/fge/uri-template) now that it is written and functional.
