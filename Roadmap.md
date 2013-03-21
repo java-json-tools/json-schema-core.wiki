@@ -4,7 +4,7 @@ Ideas thrown in the wild. Not necessarily in order.
 
 ## For 1.2.x
 
-### Move JSON Patch and JSON Pointer out of this package
+### Move JSON Patch and JSON Pointer out of this package (DONE)
 
 Both are in -core for now, but can be used by other packages.
 
