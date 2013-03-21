@@ -1,3 +1,8 @@
+### 1.1.3
+
+* Move JSON Pointer support to, and depend on, [jackson-coreutils](https://github.com/fge/jackson-coreutils).
+* Move JSON Patch to [another package](https://github.com/fge/json-patch).
+
 ### 1.1.2
 
 * `.toString()` fix for `AbstractProcessingReport`.
