@@ -22,6 +22,10 @@ public interface Processor<IN extends MessageProvider, OUT extends MessageProvid
 
 See the section about logging for more explanations about `MessageProvider`.
 
+### RawProcessor
+
+This is a helper abstract class over `Processor`. It uses `ValueHolder` to wrap the input and output of a processor. As `ValueHolder` implements `MessageProvider`, it means you don't have to worry about implementing this interface.
+
 ### ProcessorChain
 
 `ProcessorChain` allows to chain processors together: if the output of a processor `p1` is compatible with the output of processor `p2`, then you can create a new processor `p` which is the result of `p2` applied to the output of `p1` like so:
