@@ -16,6 +16,10 @@ Right now, only schema redirects exist. Also implement path redirects.
 
 Right now, all the logic is "hardcoded" within `SchemaLoader`. Split into different processors. Particularly beneficial for URI rework before loading.
 
+### Draft v4 Hyperschema validation support (in progress)
+
+Use [uri-template](https://github.com/fge/uri-template) now that it is written and functional.
+
 ## Future plans
 
 Some of these may, or may not, make it in 1.2.x.
@@ -34,6 +38,6 @@ Right now, this is done by hand. Scenario:
 
 Find a generic way to allow such combinations. Find a generic way to "wait for" `p1` and `p2` before invoking `p`.
 
-### Hyperschema validation support
+### Draft v3 hyperschema validation support?
 
-Use [uri-template](https://github.com/fge/uri-template) now that it is written and functional.
+Very complicated. And probably not worth it.
