@@ -28,7 +28,7 @@ This is a helper abstract class over `Processor`. It uses `ValueHolder` to wrap 
 
 ### ProcessorChain
 
-`ProcessorChain` allows to chain processors together: if the output of a processor `p1` is compatible with the output of processor `p2`, then you can create a new processor `p` which is the result of `p2` applied to the output of `p1` like so:
+`ProcessorChain` allows to chain processors together: if the output of a processor `p1` is compatible with the input of processor `p2`, then you can create a new processor `p` which is the result of `p2` applied to the output of `p1` like so:
 
 ```java
 Processor<X, Y> p1;
