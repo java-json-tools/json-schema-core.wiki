@@ -4,6 +4,12 @@ Ideas thrown in the wild. Not necessarily in order.
 
 ## For 1.2.x
 
+### Simplify pre-validation processing when possible
+
+Some schemas don't have JSON References. Some schemas can be fully validated before instance validation.
+
+Account for these, simplify pre-validation.
+
 ### Move JSON Patch and JSON Pointer out of this package (DONE)
 
 Both are in -core for now, but can be used by other packages.
@@ -16,7 +22,7 @@ Right now, only schema redirects exist. Also implement path redirects.
 
 Right now, all the logic is "hardcoded" within `SchemaLoader`. Split into different processors. Particularly beneficial for URI rework before loading.
 
-### Draft v4 Hyperschema validation support (in progress)
+### Draft v4 Hyperschema validation support (DONE)
 
 Use [uri-template](https://github.com/fge/uri-template) now that it is written and functional.
 
