@@ -2,7 +2,7 @@
 
 * Convert all error messages to use a Java resource bundle.
 * Maven artifact is now OSGi ready (thanks to [Matt Bishop](https://github.com/mbishop)).
-* Full hyperschema syntax validation support (as a result, added dependency on [uri-template](https://github.com/fge/uri-template).
+* Full hyperschema syntax validation support (as a result, added dependency on [uri-template](https://github.com/fge/uri-template)).
 
 ### 1.1.3
 
