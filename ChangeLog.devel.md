@@ -1,3 +1,9 @@
+### 1.1.5
+
+* Use [msg-simple](https://github.com/fge/msg-simple) for all message needs, get rid of old enums.
+* Syntax validation messages can be modified.
+* Schema walking API changes.
+
 ### 1.1.4
 
 * Convert all error messages to use a Java resource bundle.
