@@ -10,6 +10,10 @@ Some schemas don't have JSON References. Some schemas can be fully validated bef
 
 Account for these, simplify pre-validation.
 
+### Generalize use of (msg-simple)[https://github.com/fge/msg-simple]
+
+Using enums is a pain, and not extensible. Allow for extensibility as well (this one should be easy).
+
 ### Move JSON Patch and JSON Pointer out of this package (DONE)
 
 Both are in -core for now, but can be used by other packages.
