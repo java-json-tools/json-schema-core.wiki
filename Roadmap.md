@@ -30,6 +30,12 @@ Right now, all the logic is "hardcoded" within `SchemaLoader`. Split into differ
 
 Use [uri-template](https://github.com/fge/uri-template) now that it is written and functional.
 
+### Make schema walking worth it; what about instance walking?
+
+Schema walking is tested, fine; but it is not really put to use.
+
+Also, what about the ability to walk instances? What use would there be?
+
 ## Future plans
 
 Some of these may, or may not, make it in 1.2.x.
