@@ -10,6 +10,10 @@ Some schemas don't have JSON References. Some schemas can be fully validated bef
 
 Account for these, simplify pre-validation.
 
+### Get rid of custom unchecked exceptions
+
+They don't really serve a purpose after all. The JDK has plenty of them already.
+
 ### Generalize use of [msg-simple](https://github.com/fge/msg-simple) (DONE)
 
 Using enums is a pain, and not extensible. Allow for extensibility as well (this one should be easy).
