@@ -4,8 +4,8 @@ This API already has its javadoc written. It is now complete. See [this page](wi
 
 ### Versions
 
-* current stable version: <b>1.0.2</b> ([ChangeLog](wiki/ChangeLog));
-* current development version: <b>1.1.6</b> ([ChangeLog](wiki/ChangeLog.devel)).
+* current stable version: **1.0.2** ([ChangeLog](wiki/ChangeLog), [Javadoc](http://fge.github.io/json-schema-core/stable/index.html));
+* current development version: **1.1.6** ([ChangeLog](wiki/ChangeLog.devel), [Javadoc](http://fge.github.io/json-schema-core/devel/index.html)).
 
 ### Future plans
 
