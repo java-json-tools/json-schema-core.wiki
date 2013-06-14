@@ -10,7 +10,7 @@ Some schemas don't have JSON References. Some schemas can be fully validated bef
 
 Account for these, simplify pre-validation.
 
-### Generalize use of [msg-simple](https://github.com/fge/msg-simple)
+### Generalize use of [msg-simple](https://github.com/fge/msg-simple) (DONE)
 
 Using enums is a pain, and not extensible. Allow for extensibility as well (this one should be easy).
 
@@ -47,6 +47,10 @@ Right now, this is done by hand. Scenario:
 * processor `p` has an input consisting of a combination of `O1` and `O2`.
 
 Find a generic way to allow such combinations. Find a generic way to "wait for" `p1` and `p2` before invoking `p`.
+
+### Dependency injection?
+
+The chain of builders to generate configurations etc is quite long. See if dependency injection can simplify matters somewhat.
 
 ### Draft v3 hyperschema validation support?
 
