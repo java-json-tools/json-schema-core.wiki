@@ -8,11 +8,7 @@ Ideas thrown in the wild. Not necessarily in order.
 
 Some schemas don't have JSON References. Some schemas can be fully validated before instance validation.
 
-Account for these, simplify pre-validation.
-
-### Get rid of custom unchecked exceptions
-
-They don't really serve a purpose after all. The JDK has plenty of them already.
+Account for these, simplify pre-validation. Can gain a LOT of time in some scenarios.
 
 ### Generalize use of [msg-simple](https://github.com/fge/msg-simple) (DONE)
 
@@ -22,13 +18,18 @@ Using enums is a pain, and not extensible. Allow for extensibility as well (this
 
 Both are in -core for now, but can be used by other packages.
 
-### Path redirects
+### Schema loading rework
 
-Right now, only schema redirects exist. Also implement path redirects.
+Implement the following:
 
-### Make schema loading use processors
+* full path redirects;
+* "closed" schema repositories.
 
-Right now, all the logic is "hardcoded" within `SchemaLoader`. Split into different processors. Particularly beneficial for URI rework before loading.
+Also, make schema loading into a processor.
+
+### Get rid of `ProcessingError` (nearly there)
+
+All unchecked exceptions are now gone; only this one remains. Where it is left, replace with a plain, simple `RuntimeException`.
 
 ### Draft v4 Hyperschema validation support (DONE)
 
