@@ -18,16 +18,16 @@ Using enums is a pain, and not extensible. Allow for extensibility as well (this
 
 Both are in -core for now, but can be used by other packages.
 
-### Schema loading rework
+### Schema loading rework (IN PROGRESS)
 
 Implement the following:
 
-* full path redirects;
+* full path redirects (IN PROGRESS);
 * "closed" schema repositories.
 
 Also, make schema loading into a processor.
 
-### Get rid of `ProcessingError` (nearly there)
+### Get rid of `ProcessingError` (DONE)
 
 All unchecked exceptions are now gone; only this one remains. Where it is left, replace with a plain, simple `RuntimeException`.
 
@@ -35,7 +35,7 @@ All unchecked exceptions are now gone; only this one remains. Where it is left, 
 
 Use [uri-template](https://github.com/fge/uri-template) now that it is written and functional.
 
-### Make schema walking worth it; what about instance walking?
+### Make schema walking worth it; what about instance walking? (IN PROGRESS)
 
 Schema walking is tested, fine; but it is not really put to use.
 
