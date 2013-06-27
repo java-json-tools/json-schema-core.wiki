@@ -22,7 +22,7 @@ Both are in -core for now, but can be used by other packages.
 
 Implement the following:
 
-* full path redirects (IN PROGRESS);
+* full path redirects (DONE);
 * "closed" schema repositories.
 
 Also, make schema loading into a processor.
