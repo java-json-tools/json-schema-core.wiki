@@ -1,3 +1,22 @@
+### 1.1.8
+
+* Allow to read JSON Schemas from non standard JSON files (comments etc),
+  courtesy of [Randy Watler](https://github.com/rwatler).
+* Rework schema walking code; mark as `@Beta`.
+* Fix javadoc generation.
+* Update msg-simple dependency; remove `ServiceLoader` support.
+* Add path redirections in addition to schema redirections in a new
+  `URITransformer` class.
+* Many dependency updates (jackson-coreutils, uri-template, etc etc).
+
+### 1.1.7
+
+* Update msg-simple dependency.
+* Fix gross mistake with message bundles loading.
+* Make core error messages more informational.
+* Get rid of all inheritors of `ProcessingError`; mark the latter as deprecated.
+* Skeleton code for new schema walking logic.
+
 ### 1.1.6
 
 * `ProcessingMessage` can now have parameterized messages.
