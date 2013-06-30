@@ -120,7 +120,7 @@ Given that all these utility classes output processors, you can create arbitrari
 
 ## Schema walker, schema listener
 
-Currently undergoing a rewrite. The existing API sucks.
+Currently undergoing a rewrite.
 
 ## Logging 
 
