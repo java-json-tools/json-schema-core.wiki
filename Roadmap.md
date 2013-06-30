@@ -66,3 +66,7 @@ The chain of builders to generate configurations etc is quite long. See if depen
 ### Draft v3 hyperschema validation support?
 
 Very complicated. And probably not worth it.
+
+### Line number in error messages when validating?
+
+Feature request opened on json-schema-validator. Heh, why not! But it is going to be quite complicated...
