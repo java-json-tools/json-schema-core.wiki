@@ -1,6 +1,6 @@
 ## Introduction
 
-This is an overview of the components of this library as of 1.1.x.
+This is an overview of the components of this library on the master branch.
 
 ## Processors, processor chains and selectors
 
