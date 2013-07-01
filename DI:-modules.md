@@ -6,7 +6,7 @@ This supposes that -core has all the base classes, some of which are currently i
 
 # Modules
 
-## LoaderModule
+## ReaderModule
 
 ### Role
 
@@ -30,7 +30,7 @@ Describes how to resolve JSON References.
 
 ### Dependencies
 
-Loader (for parsing input streams and generating `SchemaTree` instances).
+ReaderModule (for parsing input streams and generating `SchemaTree` instances).
 
 ### Contents
 
