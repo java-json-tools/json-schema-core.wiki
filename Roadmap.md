@@ -41,6 +41,12 @@ Schema walking is tested, fine; but it is not really put to use.
 
 Also, what about the ability to walk instances? What use would there be?
 
+### Dependency injection
+
+The chain of builders to generate configurations etc is quite long. See if dependency injection can simplify matters somewhat.
+
+For this, the best plan would be to migrate all core types to this package from -validator. Right now, only -validator has the ability to build a full validation processor because only it has, for instance, `Keyword`.
+
 ## Future plans
 
 Some of these may, or may not, make it in 1.2.x.
@@ -58,10 +64,6 @@ Right now, this is done by hand. Scenario:
 * processor `p` has an input consisting of a combination of `O1` and `O2`.
 
 Find a generic way to allow such combinations. Find a generic way to "wait for" `p1` and `p2` before invoking `p`.
-
-### Dependency injection?
-
-The chain of builders to generate configurations etc is quite long. See if dependency injection can simplify matters somewhat.
 
 ### Draft v3 hyperschema validation support?
 
