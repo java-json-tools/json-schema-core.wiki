@@ -47,6 +47,8 @@ The chain of builders to generate configurations etc is quite long. See if depen
 
 For this, the best plan would be to migrate all core types to this package from -validator. Right now, only -validator has the ability to build a full validation processor because only it has, for instance, `Keyword`.
 
+See [here](https://github.com/fge/json-schema-core/wiki/DI:-modules).
+
 ## Future plans
 
 Some of these may, or may not, make it in 1.2.x.
