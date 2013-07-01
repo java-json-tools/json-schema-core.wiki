@@ -6,7 +6,7 @@ This supposes that -core has all the base classes, some of which are currently i
 
 # Modules
 
-## Loader
+## LoaderModule
 
 ### Role
 
@@ -22,7 +22,7 @@ None.
 * In the future: `JsonParser` implementation.
 * Addressing mode.
 
-## Resolver
+## ResolverModule
 
 ### Role
 
@@ -39,7 +39,7 @@ Loader (for parsing input streams and generating `SchemaTree` instances).
 * Namespace, URI redirections.
 
 
-## Schema syntax
+## SyntaxModule
 
 ### Role
 
@@ -52,15 +52,5 @@ None.
 ### Contents
 
 * List of `SyntaxChecker`s.
+* List of messages. (FIXME: split?)
 * In the future? List of `PointerCollector`s if syntax checking can be split in two.
-
-## Analyzer
-
-### Role
-
-* Precomputes the schema to determine the optimal loading/resolving configuration.
-* Checks schema syntax.
-
-### Dependencies
-
-Resolver, schema syntax.
