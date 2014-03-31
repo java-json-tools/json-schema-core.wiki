@@ -1,3 +1,7 @@
+### 1.0.3
+
+* Add option to disable schema caching (backport from 1.1.9)
+
 ### 1.0.2
 
 * Import syntax validation, ref resolving, loading configuration from -validator
