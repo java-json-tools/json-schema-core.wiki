@@ -49,3 +49,8 @@ Since the specification explicitly allows any object member other than schema ke
 ### FAIL_ON_ILLEGAL_JSON_REFERENCES (enabled by default)
 
 "id"s can be written so that a resolution scope is an invalid JSON Reference; if this option is enabled, such an occurrence will raise a syntax error.
+
+
+## API
+
+TODO
