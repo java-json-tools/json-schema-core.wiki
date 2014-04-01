@@ -38,6 +38,10 @@ If a load request for a URI which is not a valid JSON Reference (that is, its fr
 
 ## API
 
+### JsonSchemaLoaderFactory
+
+Factory to create all components below.
+
 ### JsonSchemaLoader
 
 Abstract class (or interface?). Methods:
@@ -48,11 +52,11 @@ Abstract class (or interface?). Methods:
 
 ### UriTransformer
 
-Inside a `JsonSchemaLoader`. Takes care of namespace/schema redirections etc.
+Inside a `JsonSchemaLoader`. Takes care of namespace/schema redirections etc. Interface?
 
 ### JsonReferenceResolver
 
-Within, and uses, a `JsonSchemaLoader`. Is in charge of full JSON Reference resolution, conflict detection etc.
+Within, and uses, a `JsonSchemaLoader`. Is in charge of full JSON Reference resolution, conflict detection etc. Interface?
 
 ## Other links
 
