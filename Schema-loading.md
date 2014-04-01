@@ -16,6 +16,10 @@ Use a set of options for loading schemas according to the user's need.
 
 Proposed name: interface `SchemaLoadingOption`; implementation: `DefaultSchemaLoadingOption.*`
 
+### REJECT_DUPLICATE_OBJECT_MEMBERS (true by default)
+
+RFC 7159 does not explicitly reject such stuff; but it is ill-formed JSON.
+
 ### USE_TOPLEVEL_ID_AS_URI (false by default)
 
 If a schema is loaded anonymously, and a top level "id" is found is a valid, absolute JSON Reference, then the schema is loaded in cache using that URI.
