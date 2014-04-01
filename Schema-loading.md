@@ -44,7 +44,15 @@ Abstract class (or interface?). Methods:
 
 * `load(JsonNode)`: load a schema anonymously;
 * `preload(URI, JsonNode)`: preload a schema at a given URI;
-* `load(URI)`: load a schema at a given URI; possibly with a fragment part.
+* `load(URI)`: load a schema at a given URI; possibly a reference, and possibly with a fragment part.
+
+### UriTransformer
+
+Inside a `JsonSchemaLoader`. Takes care of namespace/schema redirections etc.
+
+### JsonReferenceResolver
+
+Within, and uses, a `JsonSchemaLoader`. Is in charge of full JSON Reference resolution, conflict detection etc.
 
 ## Other links
 
