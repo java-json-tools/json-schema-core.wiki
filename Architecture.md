@@ -118,10 +118,6 @@ Given that all these utility classes output processors, you can create arbitrari
 * it uses `CachingProcessor` to cache the results of previously computed references and keyword builds;
 * it uses `ProcessingResult` to operate in unchecked mode.
 
-## Schema walker, schema listener
-
-Currently undergoing a rewrite.
-
 ## Logging 
 
 ### Introduction
