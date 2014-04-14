@@ -4,7 +4,7 @@ Ideas thrown in the wild. Not necessarily in order.
 
 ## For 1.2.x
 
-### Simplify pre-validation processing when possible
+### Simplify pre-validation processing when possible (ABANDONED)
 
 Some schemas don't have JSON References. Some schemas can be fully validated before instance validation.
 
@@ -18,12 +18,12 @@ Using enums is a pain, and not extensible. Allow for extensibility as well (this
 
 Both are in -core for now, but can be used by other packages.
 
-### Schema loading rework (IN PROGRESS)
+### Schema loading rework (PARTIALLY DONE)
 
 Implement the following:
 
 * full path redirects (DONE);
-* "closed" schema repositories.
+* "closed" schema repositories (ABANDONED).
 
 Also, make schema loading into a processor.
 
@@ -35,19 +35,17 @@ All unchecked exceptions are now gone; only this one remains. Where it is left, 
 
 Use [uri-template](https://github.com/fge/uri-template) now that it is written and functional.
 
-### Make schema walking worth it; what about instance walking? (IN PROGRESS)
+### Make schema walking worth it; what about instance walking? (ABANDONED)
 
 Schema walking is tested, fine; but it is not really put to use.
 
 Also, what about the ability to walk instances? What use would there be?
 
-### Dependency injection
+### Dependency injection (ABANDONED)
 
 The chain of builders to generate configurations etc is quite long. See if dependency injection can simplify matters somewhat.
 
 For this, the best plan would be to migrate all core types to this package from -validator. Right now, only -validator has the ability to build a full validation processor because only it has, for instance, `Keyword`.
-
-See [here](https://github.com/fge/json-schema-core/wiki/DI:-modules).
 
 ## Future plans
 
@@ -74,3 +72,4 @@ Very complicated. And probably not worth it.
 ### Line number in error messages when validating?
 
 Feature request opened on json-schema-validator. Heh, why not! But it is going to be quite complicated...
+
