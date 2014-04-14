@@ -16,6 +16,10 @@ This package now uses [Gradle](http://gradle.org) as a build system. The gradle 
 
 Nearly all packages have been moved from `com.github.fge.jsonschema` to `com.github.fge.jsonschema.core`.
 
+### Draft v4 hyperschema syntax support
+
+This packge now recognizes, and checks the syntax of, JSON Schema hyperschema specific keywords (`links` in particular).
+
 ## Messages
 
 ### Customizable, i18n dependent messages
