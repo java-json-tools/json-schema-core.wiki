@@ -1,3 +1,8 @@
+### 1.0.4
+
+* Fix bug with Rhino context: sealing the context can conflict with other
+  packages which also do this, such as, for instance, WebLogic.
+
 ### 1.0.3
 
 * Add option to disable schema caching (backport from 1.1.9)
