@@ -1,6 +1,6 @@
 ### 1.2.4
 
-* Introduce `SchemaKey`; allows to cure [issue #102 of -validator](https://github.com/fge/json-schema-validator/issues/102].
+* Introduce `SchemaKey`; allows to cure [issue #102 of -validator](https://github.com/fge/json-schema-validator/issues/102).
 
 ### 1.2.3
 
