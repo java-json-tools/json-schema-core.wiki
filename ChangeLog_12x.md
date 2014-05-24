@@ -1,3 +1,7 @@
+### 1.2.4
+
+* Introduce `SchemaKey`; allows to cure [issue #102 of -validator](https://github.com/fge/json-schema-validator/issues/102].
+
 ### 1.2.3
 
 * Fix bug with resource loading using `JsonLoader`; sometimes `JsonLoader.class.getResource()` doesn't work, fall back to the current context classloader in this case.
