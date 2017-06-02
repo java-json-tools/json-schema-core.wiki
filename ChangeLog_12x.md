@@ -1,3 +1,7 @@
+### 1.2.8
+* Rhino on Dalvik/ART
+* Add ability to configure cache sizes in json-schema-core
+
 ### 1.2.5
 
 * Fix issue #15: URNs were incorrectly normalized
